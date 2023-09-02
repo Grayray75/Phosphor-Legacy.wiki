@@ -8,4 +8,3 @@ Things which I might implement in the future. Subject to change!
 - [x] Improve yarn mappings
 - [ ] Create new performance benchmarks
 - [ ] Implement improvements from upstream (if possible)
-- [ ] Annoy potential players that this is a fabric mod
